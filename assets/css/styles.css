@@ -47,10 +47,15 @@ a {
 }
 
 .brand {
-  font-size: 1.2rem;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-  color: var(--primary-dark);
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.brand-logo {
+  display: block;
+  height: 56px;
+  width: auto;
 }
 
 .site-nav {
@@ -234,5 +239,9 @@ h1 {
 
   .hero {
     padding-top: 36px;
+  }
+
+  .brand-logo {
+    height: 46px;
   }
 }
